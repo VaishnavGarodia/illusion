@@ -1,0 +1,11 @@
+{
+  "name": "Illusionary",
+  "displayName": "Illusionary",
+  "orientation": "portrait",
+  "ios": {
+    "supportsTablet": true
+  },
+  "android": {
+    "userInterfaceStyle": "dark"
+  }
+}

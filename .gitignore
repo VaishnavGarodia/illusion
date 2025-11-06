@@ -1,0 +1,125 @@
+# Node dependencies
+node_modules/
+
+# Build files
+/android/app/build/
+/android/build/
+/ios/build/
+/ios/Pods/
+
+# Ruby files (if you want to ignore .rb files)
+*.rb
+
+# Gem-related files
+/.bundle/
+/vendor/bundle/
+/.gems
+# Gemfile.lock should be committed for team consistency
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Metro Bundler
+.expo/
+.expo-shared/
+
+# Watchman
+.watchmanconfig
+
+# IDE
+.vscode/
+.idea/
+xcuserdata/
+
+# Android
+/android/.gradle/
+/android/.idea/
+/android/local.properties
+/android/app/.cxx/
+/android/captures/
+/android/app/release/
+/android/app/debug/
+/android/app/libs/
+/android/keystores/debug.keystore
+/android/*.hprof
+/android/*.iml
+/android/**/*.iml
+
+# iOS
+/ios/xcuserdata/
+/ios/*.xcuserstate
+/ios/*.xcarchive
+/ios/DerivedData/
+/ios/*.ipa
+/ios/*.dSYM.zip
+/ios/Frameworks/
+/ios/fastlane/report.xml
+/ios/fastlane/Preview.html
+/ios/fastlane/screenshots/
+/ios/fastlane/test_output/
+/ios/Timeline.xctimeline
+/ios/Breakpoints_v2.xcbkptlist
+/ios/link-assets-manifest.json
+
+# Environment variables
+.env
+
+# Machine-specific configurations
+*.local
+
+# Misc
+/tmp/
+/dist/
+/.cache/
+/build/
+
+# Gradle
+/android/.gradle/
+
+# Certificates and keys
+*.mobileprovision
+*.p8
+*.p12
+*.cer
+*.jks
+*.keystore
+*.apk
+*.aab
+mapping.txt
+
+# Additional general
+*.swp
+.history/
+*.orig
+
+# Testing
+/jest-coverage/
+.jest/
+e2e/artifacts/
+detox-artifacts/
+
+# TypeScript
+*.tsbuildinfo
+
+# Package managers
+.pnp.*
+# Standardizing on npm only for better stability
+# DO NOT ignore package-lock.json as it ensures consistent installs
+yarn.lock
+.yarnrc
+.yarn/
+.yarn-integrity
+
+# Deployment services
+.vercel/
+.firebase/
+.netlify/
+# Crash reports
+crash-reports/
