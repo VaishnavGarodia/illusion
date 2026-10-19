@@ -123,3 +123,5 @@ yarn.lock
 .netlify/
 # Crash reports
 crash-reports/
+# Local secrets
+src/config/secrets.js

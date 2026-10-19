@@ -2,9 +2,10 @@
 import { Platform } from "react-native";
 import RNFS from "react-native-fs";
 import fetchWithRetry from "../utils/fetchWithRetry";
+import { ELEVENLABS_API_KEY } from "../config/secrets";
 
-// Your ElevenLabs API key
-const API_KEY = "REMOVED_ELEVENLABS_KEY";
+// ElevenLabs API key, read from src/config/secrets.js (git-ignored)
+const API_KEY = ELEVENLABS_API_KEY;
 
 /**
  * Generates a sound effect from text using ElevenLabs API
